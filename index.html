@@ -6,83 +6,221 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta
     name="description"
-    content="Personal website of Mobeen Ahmad – machine learning researcher working on multimodal AI, representation learning, and large-scale systems."
+    content="Homepage of Mobeen Ahmad – machine learning researcher working on multimodal AI, vision-language models, and large-scale systems."
   />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container">
-      <h1 class="site-title">Mobeen Ahmad</h1>
-      <p class="site-subtitle">Machine Learning Researcher · Multimodal AI</p>
+      <div class="header-main">
+        <div>
+          <h1 class="site-title">Mobeen&nbsp;Ahmad</h1>
+          <p class="site-subtitle">Machine Learning Researcher · Multimodal&nbsp;AI</p>
+          <p class="site-location">Based in Seoul, South Korea</p>
+        </div>
+        <div class="header-links">
+          <!-- TODO: Replace # with real links when ready -->
+          <a href="#" class="chip muted">Google Scholar</a>
+          <a href="#" class="chip muted">GitHub</a>
+          <a href="#" class="chip muted">CV (PDF)</a>
+        </div>
+      </div>
+
       <nav class="site-nav">
         <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section id="about" class="section">
+    <!-- HERO / SUMMARY -->
+    <section class="section hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <h2 class="hero-title">I build and evaluate multimodal AI systems.</h2>
+            <p class="hero-text">
+              I work on vision–language models, large-scale video understanding, and practical
+              MLOps for deploying these systems in real products. I’m especially interested in
+              retrieval-augmented pipelines, representation learning, and evaluation for safety
+              and robustness.
+            </p>
+            <ul class="hero-highlights">
+              <li>Multimodal LLMs &amp; video understanding</li>
+              <li>Large-scale evaluation &amp; content safety</li>
+              <li>End-to-end pipelines from research to deployment</li>
+            </ul>
+          </div>
+          <div class="hero-side">
+            <div class="info-card">
+              <h3>Current focus</h3>
+              <ul>
+                <li>Designing and evaluating video search &amp; summarization pipelines.</li>
+                <li>Fine-tuning vision–language models for safety and classification.</li>
+                <li>Building tools to read and analyze research papers more efficiently.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-alt">
       <div class="container">
         <h2>About</h2>
         <p>
-          I am a machine learning researcher working on multimodal AI, large language models, and
-          real-world deployment of vision–language systems. I currently live and work in South Korea.
+          I am a machine learning researcher working on multimodal AI and real-world deployment of
+          vision–language systems. My recent work focuses on video search and summarization,
+          content understanding, and evaluation pipelines that connect research models to
+          production constraints.
         </p>
         <p>
-          My interests include multimodal representation learning, evaluation and robustness of
-          video understanding systems, and practical MLOps for large-scale inference.
+          Broadly, I enjoy working at the boundary between <strong>research ideas</strong> and
+          <strong>systems that actually ship</strong>: designing models and representations, and
+          then building the data, training, and inference infrastructure needed to make them
+          useful in practice.
         </p>
       </div>
     </section>
 
-    <section id="research" class="section section-alt">
+    <!-- RESEARCH -->
+    <section id="research" class="section">
       <div class="container">
         <h2>Research &amp; Publications</h2>
-        <p>
-          I am in the process of organizing my publications and projects. A detailed list (with PDFs
-          and code) will appear here soon.
+        <p class="section-intro">
+          I am currently organizing my publications, patents, and project notes. A more detailed,
+          paper-style list will appear here soon.
         </p>
-        <ul class="simple-list">
-          <li>Google Scholar profile (link coming soon)</li>
-          <li>Selected preprints and patents</li>
-          <li>Slides and talk materials</li>
-        </ul>
+
+        <div class="card-list">
+          <article class="card">
+            <h3>Interests</h3>
+            <ul class="simple-list">
+              <li>Multimodal representation learning (text–image–video)</li>
+              <li>Evaluation and alignment of vision–language models</li>
+              <li>Retrieval-augmented generation and video summarization</li>
+              <li>Safety, brand suitability, and content classification</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Selected themes</h3>
+            <ul class="simple-list">
+              <li>Building evaluation pipelines for large-scale video catalogs</li>
+              <li>Leveraging LLMs and VLMs for automatic labeling and curation</li>
+              <li>Designing long-form understanding tasks over video segments</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="projects" class="section">
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-alt">
       <div class="container">
         <h2>Projects</h2>
-        <p>
-          I work on applied multimodal systems, including video search and summarization pipelines,
-          evaluation frameworks, and large-scale embedding workflows.
+        <p class="section-intro">
+          Below are a few representative areas I’ve worked on recently. Some are research-oriented;
+          others are closer to production ML engineering.
         </p>
-        <ul class="simple-list">
-          <li>Video Search &amp; Summarization (VSS) – large-scale video understanding stack</li>
-          <li>Multimodal LLM fine-tuning for safety and content classification</li>
-          <li>Tools for reading and analyzing research papers more efficiently</li>
+
+        <div class="card-list">
+          <article class="card">
+            <h3>Video Search &amp; Summarization (VSS)</h3>
+            <p>
+              End-to-end pipeline for indexing and retrieving scenes and moments from large video
+              catalogs using multimodal embeddings, ASR, and LLM-based summarization.
+            </p>
+            <ul class="tag-list">
+              <li>Multimodal retrieval</li>
+              <li>LLM summarization</li>
+              <li>Evaluation</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Content Safety &amp; Moderation</h3>
+            <p>
+              Fine-tuning vision–language models for multi-label content classification
+              (e.g., safety, topics, and suitability), with an emphasis on interpretable outputs
+              and robust thresholds.
+            </p>
+            <ul class="tag-list">
+              <li>VLM fine-tuning</li>
+              <li>Classification</li>
+              <li>Safety</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Tools for Reading Papers</h3>
+            <p>
+              Early-stage tooling to make reading and revisiting research papers more efficient:
+              linking highlights to exact locations, attaching notes, and experimenting with LLM
+              support.
+            </p>
+            <ul class="tag-list">
+              <li>Research tooling</li>
+              <li>LLM assistance</li>
+              <li>Prototyping</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Experience (short)</h2>
+        <p class="section-intro">
+          A detailed CV is available on request; this is a compact snapshot of my recent work.
+        </p>
+        <ul class="timeline">
+          <li>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Machine Learning Researcher</h3>
+              <p class="timeline-meta">Industry · Multimodal AI &amp; Video Understanding</p>
+              <p>
+                Working on video understanding, multimodal retrieval, and large-scale evaluation
+                frameworks that connect LLMs/VLMs to real production workloads.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>PhD in Computer Science</h3>
+              <p class="timeline-meta">Deep Learning &amp; Representation Learning</p>
+              <p>
+                Research on model design and training methods with a focus on reducing human effort
+                and deploying practical systems.
+              </p>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section id="contact" class="section section-alt">
       <div class="container">
         <h2>Contact</h2>
         <p>
-          The easiest way to reach me is by email. I’m open to discussions about research
-          collaboration, postdoctoral opportunities, and applied ML projects.
+          I’m open to conversations about research collaboration, postdoctoral opportunities,
+          applied ML projects, and practical deployment of multimodal systems.
         </p>
         <p>
           <strong>Email:</strong>
           <a href="mailto:ahmadmobeen24@gmail.com">ahmadmobeen24@gmail.com</a>
-          <!-- Later we'll swap this to hi@mobeenahmad.dev -->
-        </p>
-        <p>
-          I will soon link my GitHub, Google Scholar, and YouTube channel here.
+          <!-- Once email routing is set up, we will switch this to hi@mobeenahmad.dev -->
         </p>
       </div>
     </section>
