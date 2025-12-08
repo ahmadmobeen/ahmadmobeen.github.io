@@ -20,7 +20,7 @@ a:hover {
 }
 
 .container {
-  max-width: 900px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
@@ -30,26 +30,66 @@ a:hover {
 .site-header {
   background: #111;
   color: #f9f9f9;
-  padding: 2.5rem 0 1.5rem;
+  padding: 2.2rem 0 1.4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
 }
 
 .site-title {
   margin: 0;
-  font-size: 2rem;
+  font-size: 2.1rem;
 }
 
 .site-subtitle {
-  margin: 0.3rem 0 1rem;
-  opacity: 0.85;
+  margin: 0.3rem 0;
+  opacity: 0.9;
 }
 
+.site-location {
+  margin: 0.1rem 0 0.5rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.header-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: flex-end;
+}
+
+/* Chips */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  border: 1px solid rgba(249, 249, 249, 0.2);
+  cursor: default;
+}
+
+.chip.muted {
+  opacity: 0.8;
+}
+
+/* Nav */
+
 .site-nav {
-  margin-top: 0.5rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
 }
 
 .site-nav a {
-  margin-right: 1.25rem;
-  font-size: 0.95rem;
+  margin-right: 1.1rem;
   opacity: 0.9;
 }
 
@@ -58,10 +98,10 @@ a:hover {
   text-decoration: none;
 }
 
-/* Sections */
+/* Sections / layout */
 
 .section {
-  padding: 2.5rem 0;
+  padding: 2.7rem 0;
   background: #f5f5f5;
 }
 
@@ -74,12 +114,145 @@ a:hover {
   margin-bottom: 1rem;
 }
 
+.section-intro {
+  max-width: 720px;
+  margin-top: 0.2rem;
+}
+
+/* Hero */
+
+.hero {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr);
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.hero-title {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+
+.hero-text {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+
+.hero-highlights {
+  padding-left: 1.1rem;
+  margin: 0;
+}
+
+.hero-highlights li {
+  margin-bottom: 0.25rem;
+}
+
+.hero-side {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 0.6rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid #e0e0e0;
+  font-size: 0.92rem;
+}
+
+.info-card h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+}
+
+/* Cards */
+
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.4rem;
+  margin-top: 1.2rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 0.6rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+/* Lists */
+
 .simple-list {
-  padding-left: 1.2rem;
+  padding-left: 1.1rem;
+  margin: 0.3rem 0 0;
 }
 
 .simple-list li {
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.35rem;
+}
+
+.tag-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.tag-list li {
+  font-size: 0.78rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid #e0e0e0;
+  background: #fafafa;
+}
+
+/* Timeline */
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 1.1rem 0 0;
+  border-left: 1px solid #d8d8d8;
+}
+
+.timeline li {
+  position: relative;
+  padding-left: 1.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -0.34rem;
+  top: 0.35rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: #111;
+}
+
+.timeline-content h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1rem;
+}
+
+.timeline-meta {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  color: #555;
 }
 
 /* Footer */
@@ -95,12 +268,28 @@ a:hover {
 
 /* Responsive */
 
+@media (max-width: 720px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hero-side {
+    justify-content: flex-start;
+  }
+}
+
 @media (max-width: 600px) {
   .site-header {
-    text-align: center;
+    text-align: left;
+  }
+  .header-main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .site-nav {
+    margin-top: 0.8rem;
   }
   .site-nav a {
     display: inline-block;
-    margin: 0.2rem 0.5rem;
+    margin: 0.15rem 0.6rem 0.15rem 0;
   }
 }
