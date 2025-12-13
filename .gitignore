@@ -1,2 +1,17 @@
 COPILOT_TODO.md
 .github/copilot-instructions.md
+
+# Jekyll build output
+_site/
+
+# Jekyll dependencies
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundle vendor cache
+vendor/
+.bundle/
+
+# macOS
+.DS_Store
